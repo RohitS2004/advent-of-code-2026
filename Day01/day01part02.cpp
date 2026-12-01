@@ -2,39 +2,53 @@
 using namespace std;
 
 typedef long long ll;
-typedef double dbl;
 
 int main() {
+
+	// Time complexity: O(N + N)
+	// Space complexity: O(N)
 
 	ios_base::sync_with_stdio(0);
 	cin.tie(0);
 
-	freopen("input.txt", "r", stdin);
-
-	// Goal is to get the three least frequently occuring numbers from the standard input
-	// The approach is almost similar to the part one, the only thing that changed is the sorting logic, everything else remained the same
+	#ifndef ONLINE_JUDGE
+		freopen("input.txt", "r", stdin);
+	#endif
 
 	unordered_map<ll, ll> hash;
-	vector<pair<ll, ll>> arr;
-	ll num;
+	ll num = 0;
 
 	while (cin >> num) {
 		hash[num]++;
 	}
 
+	ll first = 0;
+	ll ff = INT_MAX;
+	ll second = 0;
+	ll sf = INT_MAX;
+	ll third = 0;
+	ll tf = INT_MAX;
+
 	for (auto &P : hash) {
-		arr.push_back(P);
+		if (P.second < ff) {
+			third = second;
+			tf = sf;
+			second = first;
+			sf = ff;
+			first = P.first;
+			ff = P.second;
+		}
+		else if (P.second < sf) {
+			third = second;
+			tf = sf;
+			second = P.first;
+			sf = P.second;
+		}
+		else if (P.second < tf) {
+			third = P.first;
+			tf = P.second;
+		}
 	}
 
-	sort(arr.begin(), arr.end(), [&](auto &P1, auto &P2) {
-		return P1.second <= P2.second;
-	});
-
-	ll product = 1;
-	for (ll i = 0; i < 3; i++) {
-		product = product * arr[i].first;
-	}
-
-	cout << product << "\n";
-	return 0;
+	cout << (first * second * third) << "\n";
 }
