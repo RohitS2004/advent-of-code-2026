@@ -6,3 +6,7 @@ I had heard about AOC before but never really dig deeper into it. This repositor
 ## Day - 01
 
 Alright the very first day, ***Dusty Shed***. Pretty easy question, my approach was to take all the numbers from the standard input and store them in an unordered_map which stores the number along with their frequencies and then dump all that data in a vector of pair<long long, long long> and then used the in-built sorting method to sort the array based on the second value in the pair which is the frequency of the number using a custom comparator function. Since in the first part we were asked to get the three most frequently appearing numbers and find the product of all those three numbers while in the second part we were asked to get the three least frequently appearing numbers and find the product of all those three numbers.
+
+## Day - 02
+
+So, finally solved the Day 2 ***Fulminating Farmland***. Solved it in HolyC, took a lot of time than I expected, turns out that Terry Davis was the smartest programmer ever lived, I mean holy shit, I can't even create a simple website and he created a whole freaking operating system all alone. There are some rules that you have to follow while writing HolyC which are a bit unusual than a normal programming language like C++ or Java. I read the HolyC documentation before solving the questions.
