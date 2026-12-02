@@ -10,6 +10,8 @@ I64 detect(I64 current, I64 destination) {
 
 U0 MyProgram()
 {
+
+  // Author: Rohit_08
   
   I64 total = 0;
   I64 current = 0;
