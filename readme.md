@@ -15,6 +15,6 @@ So, finally solved the Day 2 ***Fulminating Farmland***. Solved it in HolyC, too
 
 Completed the ***Foggy Forest***. This was a difficult one, took around 1 hour to complete both the problems. This time I decided to stick with C++ and going forward I'll be coding the solutions in C++. Last time I tried HolyC and it was not a pleasant experience.
 
-#Day - 04
+## Day - 04
 
 Completed the ***Perilous Pier**. I don't know how difficult it is gonna get, but this one was tough took me 2 hours to complete. 
